@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Be Creator Options</title>
+    <link rel="stylesheet" href="./options.css">
+  </head>
+  <body>
+    <main>
+      <header>
+        <p class="eyebrow">Be Creator</p>
+        <h1>Creation proof before consumption</h1>
+        <p>Protected surfaces are read-only in the MVP. History stays local until you delete it.</p>
+      </header>
+
+      <section>
+        <h2>Protected surfaces</h2>
+        <ul id="surface-list"></ul>
+      </section>
+
+      <section>
+        <h2>Progression</h2>
+        <p id="progression-summary"></p>
+      </section>
+
+      <section>
+        <div class="section-title">
+          <h2>Mission history</h2>
+          <button id="clear-history" type="button">Clear all</button>
+        </div>
+        <ol id="history-list"></ol>
+        <p id="empty-history">No creation missions saved yet.</p>
+      </section>
+    </main>
+    <script type="module" src="./options.js"></script>
+  </body>
+</html>

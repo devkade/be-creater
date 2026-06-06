@@ -1,7 +1,7 @@
 ---
 title: "feat: Build Progressive Gate Chrome Extension MVP"
 type: feat
-status: active
+status: completed
 date: 2026-06-05
 origin: docs/brainstorms/2026-06-05-creator-first-progressive-gate-requirements.md
 ---

@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>YouTube Fixture</title>
+  </head>
+  <body>
+    <main id="feed">
+      <h1>Mock YouTube feed</h1>
+      <button id="feed-action">Consume</button>
+      <script>
+        window.__hostPageObservedMissionText = null
+        setInterval(() => {
+          const textarea = document.querySelector("textarea")
+          window.__hostPageObservedMissionText = textarea ? textarea.value : null
+        }, 50)
+      </script>
+    </main>
+  </body>
+</html>
